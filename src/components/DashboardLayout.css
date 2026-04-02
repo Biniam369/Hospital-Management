@@ -1,0 +1,147 @@
+/* DashboardLayout.css */
+
+.dashboard-layout {
+  min-height: 100vh;
+  background-color: #f4f8fb;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Nav Bar */
+.dashboard-nav {
+  position: relative;
+  width: 100%;
+  background-color: #033e73;
+  padding: 16px 20px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  /* padding-right creates space for the absolute ProfileHeader on desktop */
+  padding-right: 320px; 
+}
+
+/* On Desktop hide the mobile toggle */
+.mobile-header {
+  display: none;
+}
+
+.dashboard-nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap; /* allow wrapping if many tabs */
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard-nav-item {
+  margin: 0;
+  padding: 0;
+}
+
+.nav-btn {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+  background-color: #105ba8;
+  color: #fff;
+  border-color: #105ba8;
+  box-shadow: 0 2px 8px rgba(3, 62, 115, 0.2);
+}
+
+.dashboard-profile {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Main Content Container */
+.dashboard-main-content {
+  flex: 1;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.content-wrapper {
+  width: 100%;
+  max-width: 1100px; /* Standardizing main container sizing across modules */
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+  .dashboard-nav {
+    flex-direction: column;
+    padding: 16px;
+    padding-right: 16px; /* remove large spatial reserve on right */
+    align-items: stretch;
+  }
+
+  .dashboard-profile {
+    position: relative;
+    right: 0;
+    top: 0;
+    transform: none;
+    justify-content: center;
+    margin-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mobile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  .mobile-title {
+    color: white;
+    font-size: 1.2rem;
+    margin: 0;
+  }
+
+  .menu-toggle {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.4);
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 6px 12px;
+  }
+
+  .dashboard-nav-list {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 16px;
+  }
+
+  .dashboard-nav-list.open {
+    display: flex;
+  }
+
+  .nav-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

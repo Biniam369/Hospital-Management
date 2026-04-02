@@ -1,0 +1,68 @@
+.profile-header {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  background-color: transparent;
+  box-shadow: none;
+  gap: 20px;
+  border-bottom: none;
+  z-index: 10;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-right: 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.role-icon {
+  padding: 8px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.admin-icon { color: #ffcccc; }
+.doctor-icon { color: #82b1ff; }
+.nurse-icon { color: #ccffcc; }
+.patient-icon { color: #ffe6cc; }
+
+.profile-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.profile-role.badge {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #b3d4ff;
+  margin-top: 2px;
+}
+
+.signout-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: transparent;
+  color: #ff6b6b;
+  border: 1px solid #ff6b6b;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.signout-button:hover {
+  background-color: #ff6b6b;
+  color: #ffffff;
+}
